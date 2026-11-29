@@ -1,0 +1,6 @@
+# Core Cadence Python backend runs natively on Python 3.11+ standard library (zero external packages required).
+# Optional packages for standalone MCP stdio CLI orchestration:
+google-genai>=1.15.0
+mcp>=1.8.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1

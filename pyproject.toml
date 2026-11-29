@@ -1,0 +1,17 @@
+[project]
+name = "cadence-job-studio"
+version = "2.0.0"
+description = "Cadence — Python Multi-MCP Job Application Studio powered by Gemini, Notion MCP, and Playwright MCP."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mcp-cli = [
+  "google-genai>=1.15.0",
+  "mcp>=1.8.0",
+  "pydantic>=2.10.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+cadence = "agent:main"
