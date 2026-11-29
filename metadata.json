@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Gemini & Multi-MCP Job Studio",
+  "description": "Gemini-powered multi-MCP job application studio with a JSON Resume Library, Job Match Scoring gate, ATS resume tailoring, PDF export, Playwright human-in-the-loop review trace, and Notion database sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
